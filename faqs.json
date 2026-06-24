@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "category": "Orders",
+    "question": "How can I track my order?",
+    "answer": "Once your order ships, we will send you an email with a tracking link. You can also view real-time tracking information directly from your AuraShop account dashboard under 'My Orders'.",
+    "tags": ["track", "order status", "delivery tracking", "where is my package"]
+  },
+  {
+    "id": 2,
+    "category": "Orders",
+    "question": "Can I modify or cancel my order after placing it?",
+    "answer": "We process orders quickly to ensure fast delivery. You can cancel or modify your order within 30 minutes of placing it by going to 'My Orders' in your account. After 30 minutes, the order enters fulfillment and cannot be changed, but you can return it once it arrives.",
+    "tags": ["cancel", "modify", "change address", "edit order"]
+  },
+  {
+    "id": 3,
+    "category": "Orders",
+    "question": "What should I do if my order is marked delivered but I haven't received it?",
+    "answer": "Occasionally, carriers mark packages as delivered prematurely. Please check around your property, with neighbors, or your building manager. If your order still hasn't arrived within 24 hours of being marked delivered, please contact our support team at support@aurashop.com.",
+    "tags": ["missing package", "delivered but not here", "lost order", "not received"]
+  },
+  {
+    "id": 4,
+    "category": "Shipping",
+    "question": "What are your shipping rates and delivery times?",
+    "answer": "We offer Standard Shipping ($4.99, 3-5 business days) and Express Shipping ($12.99, 1-2 business days). Shipping is free for all orders over $75. Delivery times may vary slightly during holidays or peak seasons.",
+    "tags": ["shipping cost", "delivery time", "how long to ship", "free shipping"]
+  },
+  {
+    "id": 5,
+    "category": "Shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, AuraShop ships to over 50 countries worldwide. International shipping rates and delivery timelines (typically 7-14 business days) are calculated at checkout based on the destination and parcel weight.",
+    "tags": ["international shipping", "ship worldwide", "outside US", "global delivery"]
+  },
+  {
+    "id": 6,
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return window for most items in their original, unused condition with packaging intact. Some items, such as final sale products and personal hygiene items, are non-returnable. Return shipping is free if you use our pre-paid return label.",
+    "tags": ["return policy", "how to return", "refund policy", "return window"]
+  },
+  {
+    "id": 7,
+    "category": "Returns",
+    "question": "How long does it take to process a refund?",
+    "answer": "Once we receive your returned item at our warehouse, it takes 3-5 business days to inspect and process. Refunds are credited back to your original payment method, and typically take 5-10 business days to appear on your bank statement.",
+    "tags": ["refund timeline", "when do I get refund", "money back", "refund status"]
+  },
+  {
+    "id": 8,
+    "category": "Payments",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Shop Pay (which offers interest-free installments).",
+    "tags": ["payment methods", "how to pay", "credit card", "apple pay", "paypal"]
+  },
+  {
+    "id": 9,
+    "category": "Payments",
+    "question": "My promo code is not working. What should I do?",
+    "answer": "Please ensure the code is spelled correctly and that the items in your cart qualify for the promo (some codes exclude sale items). Also, check the expiration date. Note that only one promo code can be applied per order.",
+    "tags": ["promo code", "discount code", "coupon not working", "failed discount"]
+  },
+  {
+    "id": 10,
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click the 'Forgot Password' link on the login page. Enter your registered email address, and we will send you a secure link to create a new password.",
+    "tags": ["reset password", "change password", "forgot password", "login issue"]
+  },
+  {
+    "id": 11,
+    "category": "Account",
+    "question": "Can I delete my AuraShop account?",
+    "answer": "Yes, if you wish to permanently delete your account and remove all personal data, please navigate to Account Settings > Privacy & Data and click 'Delete Account'. This action is irreversible.",
+    "tags": ["delete account", "close account", "remove data", "privacy"]
+  }
+]
